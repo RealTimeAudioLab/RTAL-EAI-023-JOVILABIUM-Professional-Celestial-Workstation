@@ -1,0 +1,5 @@
+Base SHA256: f3804bcb3374faa7a7164b74409bed991eecbf98dd18e81cf584be44037219a2
+Unchanged: LICENSE, START_PREVIEW.bat, START_STUDIO.bat, preview_state.txt, protocol.py, requirements.txt, test_studio.py, NATIVE_V0_8A_PC.txt
+Changed: BUILD_EXE.bat, README_DE.md, studio.py, transport.py
+Replaced previews: JOVILABIUM_V0_8A_PC_STUDIO_PREVIEW.png, JOVILABIUM_V0_8A_PC_MIXER_PREVIEW.png
+Firmware archive V0.8A unchanged; no firmware included in PC-only update.

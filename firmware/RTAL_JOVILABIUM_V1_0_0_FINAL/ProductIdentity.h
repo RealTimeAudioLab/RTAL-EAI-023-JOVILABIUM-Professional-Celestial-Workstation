@@ -1,0 +1,11 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+#pragma once
+#define RTAL_BRAND "RealTimeAudioLab"
+#define RTAL_PRODUCT "JOVILABIUM"
+#define RTAL_VERSION "V1.0.0 FINAL"
+#define RTAL_RELEASE_TITLE "PROFESSIONAL CELESTIAL WORKSTATION"
+#define RTAL_PRODUCT_SHORT "RTAL " RTAL_PRODUCT
+#define RTAL_PRODUCT_FULL RTAL_BRAND " " RTAL_PRODUCT
+#define RTAL_PRODUCT_BANNER RTAL_PRODUCT_FULL " " RTAL_VERSION " - " RTAL_RELEASE_TITLE
+/* Separate SD user library, never overwrite factory data. */
+#define RTAL_SD_ROOT "/RTAL_JOVILABIUM/"

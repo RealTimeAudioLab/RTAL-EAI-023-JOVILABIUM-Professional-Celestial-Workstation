@@ -1,0 +1,14 @@
+PC STATE PASS 192 actual engine snapshots, all 16 setups / 12 pages, 1536 cards, 3072 grid labels
+PC FILE PASS JVL1 roundtrip, 284 single-byte corruptions rejected
+PC TRANSPORT PASS fragmented serial lines, unsolicited logs, edit ACK, library page, export, 8 chunks + SD status verification (mock)
+PC TRANSPORT PASS chunk failure sends abort
+PC TK GUI PASS 192 state updates, 5 workspaces, real Tk widget construction (offline)
+SELECTOR PASS automatic 18-page catalog scan + P09 hardware readback
+SELECTOR PASS direct recall from all 5 workspaces, factory wrap P15/P00
+SELECTOR PASS USER browsing without recall, sparse slots U000/U007/U127, wrap and direct load
+SELECTOR PASS external TFT/MIDI program and bank change follows snapshot
+SELECTOR PASS refused recall preserves actual selection; refresh removes deleted slot; offline SD blocks USER
+SELECTOR PASS full 128-slot USER catalog and empty online library
+SELECTOR PASS busy/bench/pending/stale/disconnect guards; no stale USER cache
+MIX MAILBOX PASS 60000 updates coalesced to 6 latest values; stale generation refused, no replay
+MIX GUI PASS six live faders during playback, exact final values, hardware readback, changing full tags, mute/solo/all, same-slot recall cancellation, SD rejection, disconnect

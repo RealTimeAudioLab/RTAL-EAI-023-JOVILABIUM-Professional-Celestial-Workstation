@@ -1,0 +1,5 @@
+PC STATE PASS 192 actual engine snapshots, all 16 setups / 12 pages, 1536 cards, 3072 grid labels
+PC FILE PASS JVL1 roundtrip, 284 single-byte corruptions rejected
+PC TRANSPORT PASS fragmented serial lines, unsolicited logs, edit ACK, library page, export, 8 chunks + SD status verification (mock)
+PC TRANSPORT PASS chunk failure sends abort
+PC TK GUI PASS 192 state updates, 5 workspaces, real Tk widget construction (offline)

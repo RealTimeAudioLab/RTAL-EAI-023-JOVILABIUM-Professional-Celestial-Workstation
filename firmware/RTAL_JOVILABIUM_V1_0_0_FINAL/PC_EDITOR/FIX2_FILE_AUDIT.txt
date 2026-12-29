@@ -1,0 +1,19 @@
+Base RTAL_JOVILABIUM_STUDIO_V0_8A_FIX1_GLOBAL_PROGRAM_SELECTOR_WORKFLOW_OPTIMIZATION_WINDOWS_BUILD_KIT.zip
+SHA256 4f2e85070fa61d8855f77d24e06a3f471b8e22b6145c6a0f9e8719142fd17b84
+Old files 18, unchanged 8, modified 8, removed/renamed 2, added 2 (before this audit)
+Original engine unchanged 0/0
+MODIFIED
+BUILD_EXE.bat
+README_DE.md
+preview_state.txt
+protocol.py
+studio.py
+test_states.txt
+test_studio.py
+transport.py
+REMOVED/RENAMED
+JOVILABIUM_STUDIO_V0_8A_FIX1_EDITOR.png
+JOVILABIUM_STUDIO_V0_8A_FIX1_MIXER.png
+ADDED
+NATIVE_V0_8A_FIX2_PC.txt
+test_realtime_mixer.py
