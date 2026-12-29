@@ -5,6 +5,8 @@ RealTimeAudioLab · 29 December 2026 · Open-source embedded electronic music wo
 
 ## Listen & watch
 
+https://github.com/user-attachments/assets/946d965f-e870-4488-bb14-11ead317da9c
+
 [![JOVILABIUM sound demonstration](media/DEMO_PREVIEW.webp)](media/RTAL_JOVILABIUM_Sound_Demo.mp4)
 
 **[Watch the MP4 sound demo](media/RTAL_JOVILABIUM_Sound_Demo.mp4)** · 2:54 · 960 × 540 · stereo
