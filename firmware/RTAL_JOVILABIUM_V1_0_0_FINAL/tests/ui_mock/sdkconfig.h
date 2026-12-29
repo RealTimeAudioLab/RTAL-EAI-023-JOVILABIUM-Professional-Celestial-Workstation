@@ -1,0 +1,3 @@
+#pragma once
+#define CONFIG_TINYUSB_MIDI_ENABLED 1
+#define ARDUINO_USB_MODE 0
