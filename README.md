@@ -69,7 +69,7 @@ Read [schematics and hardware modification](schematic/README.md), [pinout and sa
 
 Open [FINAL Arduino sketch](firmware/RTAL_JOVILABIUM_V1_0_0_FINAL/RTAL_JOVILABIUM_V1_0_0_FINAL.ino) from its complete folder. Compile locally; keep SD and NVS data backed up. No prebuilt binary is included. Close the Serial Monitor before opening Studio.
 
-[SD card preparation](sdcard_content/README.md) · [Release notes](RELEASE_NOTES.md) · [GitHub publication checklist](GITHUB_UPLOAD.md)
+[SD card preparation](sdcard_content/README.md) · [Release notes](RELEASE_NOTES.md)
 
 ## Factory library and original compositions
 
