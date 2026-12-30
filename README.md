@@ -7,15 +7,13 @@ RealTimeAudioLab · 29 December 2026 · Open-source embedded electronic music wo
 
 https://github.com/user-attachments/assets/946d965f-e870-4488-bb14-11ead317da9c
 
-**[Watch the MP4 sound demo](media/RTAL_JOVILABIUM_Sound_Demo.mp4)** · 2:54 · 960 × 540 · stereo
-
 **[Listen to ETERNAL ORBIT — MP3](media/RTAL_JOVILABIUM_ETERNAL_ORBIT.mp3)** · 1:55 · stereo · user-produced song
 
 These are the original owner-supplied media files. GitHub may offer a file preview or download instead of inline playback; open or download the linked media directly. [More 12-second native previews and editable setups](artist_collection/README.md).
 
 [Deutsch](README_DE.md) · [Documentation](docs/README.md) · [MIDI XLSX](docs/MIDI_Functions.xlsx) · [SD preparation](sdcard_content/README.md) · [Hardware](schematic/README.md) · [Development](DEVELOPMENT.md)
 
-![JOVILABIUM enclosure illustration](images/00_JOVILABIUM_ENCLOSURE.webp)
+![JOVILABIUM enclosure illustration](images/00_JOVILABIUM_ENCLOSURE.png)
 
 JOVILABIUM is an independent electronic instrument: five synthesized parts, evolving harmonic progressions, context-aware patterns, arrangement sections, spatial effects and a direct touch performance interface. No PC or physical panel buttons are needed to play the workstation. The companion JOVILABIUM desktop editor exposes the same hardware state. The enclosure is a project illustration; GUI images document the earlier hardware-tested interface.
 
@@ -33,22 +31,22 @@ JOVILABIUM is an independent electronic instrument: five synthesized parts, evol
 
 ## Touch interface
 
-![PLAY page, V0.9A hardware photo](images/01_JOVILABIUM_PLAY.webp)
+![PLAY page, V0.9A hardware photo](images/01_JOVILABIUM_PLAY.png)
 
-[![All twelve main pages, V0.9A hardware photos](images/GUI_OVERVIEW.webp)](docs/User_Manual_EN.pdf)
+[![All twelve main pages, V0.9A hardware photos](images/GUI_OVERVIEW.png)](docs/User_Manual_EN.pdf)
 
 | Sound | Performance | Composition |
 |---|---|---|
-| [STRINGS](images/02_JOVILABIUM_STRINGS.webp) | [PLAY](images/01_JOVILABIUM_PLAY.webp) | [CHORDS](images/07_JOVILABIUM_CHORDS.webp) |
-| [LEAD](images/03_JOVILABIUM_LEAD.webp) | [MIX](images/06_JOVILABIUM_MIX.webp) | [STEPS](images/08_JOVILABIUM_STEPS.webp) |
-| [BASS](images/04_JOVILABIUM_BASS.webp) | [PARTS](images/10_JOVILABIUM_PARTS.webp) | [SONG](images/09_JOVILABIUM_SONG.webp) |
-| [DRUMS](images/05_JOVILABIUM_DRUMS.webp) | [ECHO](images/12_JOVILABIUM_ECHO.webp) | [FX SEQ](images/11_JOVILABIUM_FX_SEQ.webp) |
+| [STRINGS](images/02_JOVILABIUM_STRINGS.png) | [PLAY](images/01_JOVILABIUM_PLAY.png) | [CHORDS](images/07_JOVILABIUM_CHORDS.png) |
+| [LEAD](images/03_JOVILABIUM_LEAD.png) | [MIX](images/06_JOVILABIUM_MIX.png) | [STEPS](images/08_JOVILABIUM_STEPS.png) |
+| [BASS](images/04_JOVILABIUM_BASS.png) | [PARTS](images/10_JOVILABIUM_PARTS.png) | [SONG](images/09_JOVILABIUM_SONG.png) |
+| [DRUMS](images/05_JOVILABIUM_DRUMS.png) | [ECHO](images/12_JOVILABIUM_ECHO.png) | [FX SEQ](images/11_JOVILABIUM_FX_SEQ.png) |
 
-[SYSTEM](images/13_JOVILABIUM_SYSTEM.webp) · [Startup artwork (V0.9A)](images/15_JOVILABIUM_STARTUP.webp)
+[SYSTEM](images/13_JOVILABIUM_SYSTEM.png) · [Startup artwork (V0.9A)](images/15_JOVILABIUM_STARTUP.png)
 
 ## JOVILABIUM desktop editor
 
-![User-supplied Studio screenshot of the technical baseline](images/14_JOVILABIUM_PC_SOUND_DESIGN_STUDIO.webp)
+![User-supplied Studio screenshot of the technical baseline](images/14_JOVILABIUM_PC_SOUND_DESIGN_STUDIO.png)
 
 The hardware remains the authority for program and parameter state. Studio provides a global program selector, all 12 engine pages, performance mixer with live fader control, library, MIDI configuration and diagnostics. It is a connected editor, not a standalone software synthesizer. Use the [Studio source and Windows build scripts](firmware/RTAL_JOVILABIUM_V1_0_0_FINAL/PC_EDITOR/). FINAL uses the same protocol 3 as the accepted RC2. Use the FINAL editor; protocol-2 builds are not compatible. A prebuilt Windows EXE is not included.
 
@@ -63,13 +61,13 @@ The hardware remains the authority for program and parameter state. Studio provi
 | Storage | FAT32 microSD; factory content built in |
 | Software | Arduino-ESP32 3.3.11, Arduino_GFX 1.6.7, Huge APP, USB OTG + CDC on boot |
 
-[![RTAL schematic V1.0.1](schematic/images/schematic_page_1.webp)](schematic/RTAL_Hardware_Schematic.pdf)
+[![RTAL schematic V1.0.1](schematic/images/schematic_page_1.png)](schematic/RTAL_Hardware_Schematic.pdf)
 
 Read [schematics and hardware modification](schematic/README.md), [pinout and safety](schematic/HARDWARE.md) and [build guide](schematic/BUILD.md) before powering the board. GPIO5 reset is for the modified board only. The optional ADC shown in the shared drawing is not used. Verify the optocoupler and power circuits for your actual hardware.
 
 Open [FINAL Arduino sketch](firmware/RTAL_JOVILABIUM_V1_0_0_FINAL/RTAL_JOVILABIUM_V1_0_0_FINAL.ino) from its complete folder. Compile locally; keep SD and NVS data backed up. No prebuilt binary is included. Close the Serial Monitor before opening Studio.
 
-[SD card preparation](sdcard_content/README.md) · [Release notes](RELEASE_NOTES.md)
+[SD card preparation](sdcard_content/README.md) · [Release notes](RELEASE_NOTES.md) · [GitHub publication checklist](GITHUB_UPLOAD.md)
 
 ## Factory library and original compositions
 
