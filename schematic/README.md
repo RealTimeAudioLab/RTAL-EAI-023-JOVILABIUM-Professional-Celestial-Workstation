@@ -4,13 +4,13 @@ RealTimeAudioLab **JOVILABIUM** · modified JC4827W543 / ESP32-S3 · V1.0.0 FINA
 
 ## System wiring
 
-[![RTAL system wiring, schematic V1.0.1 page 1](images/schematic_page_1.webp)](RTAL_Hardware_Schematic.pdf)
+[![RTAL system wiring, schematic V1.0.1 page 1](images/schematic_page_1.png)](RTAL_Hardware_Schematic.pdf)
 
 The reference design uses a PCM5102A stereo DAC, microSD and DIN/USB MIDI. The optional PCM1808 ADC shown in the shared drawing is not used by JOVILABIUM. Verify GPIO allocation and power wiring before assembly.
 
 ## MIDI interface
 
-[![RTAL DIN MIDI wiring, schematic V1.0.1 page 2](images/schematic_page_2.webp)](RTAL_Hardware_Schematic.pdf)
+[![RTAL DIN MIDI wiring, schematic V1.0.1 page 2](images/schematic_page_2.png)](RTAL_Hardware_Schematic.pdf)
 
 The drawing shows alternative input circuits. Check the exact optocoupler's supply and logic specifications and connector pin orientation before wiring. See the project-specific hardware notes for constraints.
 
