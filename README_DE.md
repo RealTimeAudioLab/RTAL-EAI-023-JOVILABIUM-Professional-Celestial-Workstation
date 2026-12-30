@@ -2,11 +2,11 @@
 
 RealTimeAudioLab · 29.12.2026 · eigenständige elektronische Workstation
 
-[![Sound-Demo](media/DEMO_PREVIEW.webp)](media/RTAL_JOVILABIUM_Sound_Demo.mp4)
+[![Sound-Demo](media/DEMO_PREVIEW.png)](media/RTAL_JOVILABIUM_Sound_Demo.mp4)
 
 **[MP4-Sound-Demo – 2:54](media/RTAL_JOVILABIUM_Sound_Demo.mp4)** · **[ETERNAL ORBIT – MP3, 1:55](media/RTAL_JOVILABIUM_ETERNAL_ORBIT.mp3)**. Originaldateien des Anwenders, unverändert. GitHub kann die Dateien statt eines eingebetteten Players als Download anbieten.
 
-![Gehäuseillustration](images/00_JOVILABIUM_ENCLOSURE.webp)
+![Gehäuseillustration](images/00_JOVILABIUM_ENCLOSURE.png)
 
 JOVILABIUM kombiniert fünf synthetisierte Parts, Akkordfolgen, rhythmische Patterns, Arrangements und Raumeffekte mit einer 480 × 272 Pixel großen Touch-Oberfläche. Ein PC ist zum Musizieren nicht erforderlich. Der optionale Desktop-Editor greift auf dieselbe Engine zu.
 
@@ -17,9 +17,9 @@ JOVILABIUM kombiniert fünf synthetisierte Parts, Akkordfolgen, rhythmische Patt
 - Sechs Mixer-Fader, Pegelanzeigen, MUTE/SOLO/ALL ON; fünf Part-Pegel per MIDI Learn. DIN und USB MIDI, CC32/PC und externer Tempo-Follower.
 - Desktop-Editor mit globaler Programmauswahl, Echtzeit-Mixer, Library, Import/Export und Diagnose; USB CDC, Protokoll 3.
 
-[![Zwölf GUI-Seiten](images/GUI_OVERVIEW.webp)](docs/User_Manual_DE.pdf)
+[![Zwölf GUI-Seiten](images/GUI_OVERVIEW.png)](docs/User_Manual_DE.pdf)
 
-![PC-Editor, früherer Stand](images/14_JOVILABIUM_PC_SOUND_DESIGN_STUDIO.webp)
+![PC-Editor, früherer Stand](images/14_JOVILABIUM_PC_SOUND_DESIGN_STUDIO.png)
 
 ## Einstieg
 
